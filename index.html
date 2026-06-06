@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS MARKETING INTELLIGENCE — Painel de Prompts</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header>
+  <div class="logo-block">
+    <div class="logo-tag">◈ Sistema de Inteligência</div>
+    <div class="logo-main">NEXUS <span>MARKETING</span></div>
+    <div class="logo-main" style="font-size: clamp(20px,3vw,36px); color: var(--muted)">INTELLIGENCE PANEL</div>
+    <div class="logo-sub">Painel Interativo de Prompts · Marketing Digital × IA</div>
+  </div>
+  <div class="header-stats">
+    <div class="stat-pill"><div class="num">10</div><div class="lbl">Seções</div></div>
+    <div class="stat-pill"><div class="num">80+</div><div class="lbl">Prompts</div></div>
+    <div class="stat-pill"><div class="num">AI</div><div class="lbl">Powered</div></div>
+  </div>
+</header>
+
+<div class="divider"></div>
+
+<!-- ============================================================
+     NAVIGATION TABS
+     ============================================================ -->
+<div class="nav-container">
+  <div class="nav-tabs">
+    <button class="tab-btn active" data-sec="1"  onclick="switchTab(1)">01 · Tendências</button>
+    <button class="tab-btn"        data-sec="2"  onclick="switchTab(2)">02 · Ideias & Conceitos</button>
+    <button class="tab-btn"        data-sec="3"  onclick="switchTab(3)">03 · IA & Conteúdo</button>
+    <button class="tab-btn"        data-sec="4"  onclick="switchTab(4)">04 · AI Agency</button>
+    <button class="tab-btn"        data-sec="5"  onclick="switchTab(5)">05 · Criadores Digitais</button>
+    <button class="tab-btn"        data-sec="6"  onclick="switchTab(6)">06 · Copywriting</button>
+    <button class="tab-btn"        data-sec="7"  onclick="switchTab(7)">07 · Agentes & ROI</button>
+    <button class="tab-btn"        data-sec="8"  onclick="switchTab(8)">08 · Claude AI</button>
+    <button class="tab-btn"        data-sec="9"  onclick="switchTab(9)">09 · Negócios com IA</button>
+    <button class="tab-btn"        data-sec="10" onclick="switchTab(10)">10 · Recursos</button>
+  </div>
+</div>
+
+<!-- ============================================================
+     MAIN CONTENT PANELS
+     ============================================================ -->
+<div class="main">
+
+  <!-- ── SECTION 1 · Tendências ─────────────────────────────── -->
+  <div class="section-panel active sec1" id="sec1">
+    <div class="section-header">
+      <div class="sec-num">01</div>
+      <div class="sec-info">
+        <div class="sec-title">Últimas Tendências & Inovações em Marketing Digital</div>
+        <div class="sec-desc">Como identificar, analisar e aplicar as tendências emergentes de marketing digital para beneficiar negócios em desenvolvimento — com foco em oportunidades práticas e ROI mensurável.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Análise de Tendências</div>
+        <div class="prompt-title">Scanner de Tendências Emergentes</div>
+        <div class="prompt-text">Atue como um estrategista sênior de marketing digital. Identifique as 10 principais tendências emergentes no marketing digital para [SETOR/NICHO] em [ANO]. Para cada tendência, forneça: nível de maturidade (emergente/em ascensão/mainstream), janela de oportunidade em meses, exemplos de marcas pioneiras, e um plano de ação de 30 dias para implementação imediata.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">IA Generativa</div>
+        <div class="prompt-title">IA Generativa no Marketing de [Setor]</div>
+        <div class="prompt-text">Analise como a IA generativa está transformando o marketing de [SETOR]. Inclua: casos de uso com maior ROI comprovado, ferramentas líderes por categoria (texto, imagem, vídeo, áudio), riscos e desafios de adoção, e um roadmap de implementação dividido em fases de 0-3 meses, 3-6 meses e 6-12 meses para uma empresa de médio porte.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Personalização</div>
+        <div class="prompt-title">Hyperpersonalização em Escala</div>
+        <div class="prompt-text">Explique como implementar hyperpersonalização em campanhas de marketing digital para [EMPRESA/PRODUTO] com orçamento de [VALOR]. Detalhe: segmentação por dados comportamentais vs. demográficos, ferramentas de automação recomendadas, métricas KPI para medir sucesso, e exemplos reais de empresas que obtiveram +40% de conversão com esta abordagem.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Social Commerce</div>
+        <div class="prompt-title">Estratégia de Social Commerce</div>
+        <div class="prompt-text">Desenvolva uma estratégia completa de social commerce para [PRODUTO/SERVIÇO] no Brasil. Inclua: plataformas prioritárias (TikTok Shop, Instagram Shopping, WhatsApp), táticas de live commerce, parcerias com micro e nano influenciadores, jornada de compra otimizada, e projeção de resultados para os primeiros 90 dias.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Voice & Audio</div>
+        <div class="prompt-title">Marketing de Voz e Áudio Digital</div>
+        <div class="prompt-text">Crie uma estratégia de marketing de voz e áudio para [MARCA]. Aborde: otimização para pesquisa por voz (VSO), criação de identidade sonora da marca, podcasting como canal de aquisição, anúncios em plataformas de streaming, e integração com assistentes virtuais (Alexa, Google Assistant). Inclua métricas de sucesso e budget mínimo recomendado.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Zero-Party Data</div>
+        <div class="prompt-title">Estratégia de Zero-Party Data</div>
+        <div class="prompt-text">Desenhe uma estratégia de coleta e uso de zero-party data para [EMPRESA] no contexto pós-cookies. Inclua: mecanismos de coleta voluntária (quizzes, preferências, surveys), sistemas de incentivo para compartilhamento de dados, arquitetura de CRM para ativação, e como usar esses dados para personalizar campanhas em todos os canais.</div>
+      </div>
+
+    </div><!-- /.prompt-grid -->
+
+    <!-- Builder -->
+    <div class="builder-section">
+      <div class="builder-title">⚡ Construtor Rápido de Prompt — Tendências</div>
+      <div class="two-col">
+        <div>
+          <span class="label-sm">Setor / Nicho</span>
+          <div class="chip-group">
+            <span class="chip" onclick="toggleChip(this,'setor')">E-commerce</span>
+            <span class="chip" onclick="toggleChip(this,'setor')">SaaS</span>
+            <span class="chip" onclick="toggleChip(this,'setor')">Saúde</span>
+            <span class="chip" onclick="toggleChip(this,'setor')">Educação</span>
+            <span class="chip" onclick="toggleChip(this,'setor')">Varejo</span>
+            <span class="chip" onclick="toggleChip(this,'setor')">Finanças</span>
+          </div>
+        </div>
+        <div>
+          <span class="label-sm">Objetivo Principal</span>
+          <div class="chip-group">
+            <span class="chip" onclick="toggleChip(this,'objetivo')">Aumentar conversões</span>
+            <span class="chip" onclick="toggleChip(this,'objetivo')">Brand awareness</span>
+            <span class="chip" onclick="toggleChip(this,'objetivo')">Reduzir CAC</span>
+            <span class="chip" onclick="toggleChip(this,'objetivo')">Reter clientes</span>
+          </div>
+        </div>
+      </div>
+      <div class="output-area" id="builder1-output"><span class="output-empty">Selecione opções acima e clique em GERAR PROMPT...</span></div>
+      <div class="action-row">
+        <button class="btn-primary"   onclick="buildPrompt1()">GERAR PROMPT</button>
+        <button class="btn-secondary" onclick="clearBuilder('builder1-output')">LIMPAR</button>
+      </div>
+    </div>
+  </div><!-- /#sec1 -->
+
+
+  <!-- ── SECTION 2 · Ideias & Conceitos ────────────────────── -->
+  <div class="section-panel sec2" id="sec2">
+    <div class="section-header">
+      <div class="sec-num">02</div>
+      <div class="sec-info">
+        <div class="sec-title">Criação de Ideias & Conceitos para Marketing Digital</div>
+        <div class="sec-desc">Prompts para geração, refinamento e validação de ideias e conceitos criativos em campanhas de marketing digital — do brainstorming à execução estratégica.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Brainstorming</div>
+        <div class="prompt-title">Gerador de Conceitos de Campanha</div>
+        <div class="prompt-text">Atue como um diretor criativo de uma agência premiada. Gere 10 conceitos únicos de campanha para [PRODUTO/SERVIÇO] com foco em [OBJETIVO]. Para cada conceito: nome da campanha, big idea em uma frase, mecanismo central de engajamento, canais primários, call-to-action principal, e estimativa de viralidade (1-10). Inclua pelo menos 3 conceitos inesperados ou contra-intuitivos.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Posicionamento</div>
+        <div class="prompt-title">Framework de Posicionamento de Marca</div>
+        <div class="prompt-text">Desenvolva o posicionamento estratégico de [MARCA] usando o framework Brand Positioning Statement. Inclua: proposta de valor única, público-alvo primário e secundário, principal concorrente e diferencial defensável, reason-to-believe, personalidade da marca em 5 adjetivos, território de comunicação, e manifesto de marca em 100 palavras.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Conteúdo Viral</div>
+        <div class="prompt-title">Fórmula de Conteúdo com Potencial Viral</div>
+        <div class="prompt-text">Analise os gatilhos psicológicos de conteúdo viral e crie 5 formatos de post para [MARCA/NICHO] com alto potencial de compartilhamento orgânico. Para cada formato: estrutura narrativa, gatilho emocional principal (humor, surpresa, identidade, utilidade), plataforma ideal, melhor horário de publicação, e métricas de sucesso para as primeiras 24h.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Storytelling</div>
+        <div class="prompt-title">Arquitetura de Storytelling de Marca</div>
+        <div class="prompt-text">Construa a arquitetura de storytelling para [MARCA] baseada no framework de Joseph Campbell (Jornada do Herói). Identifique: quem é o herói da história (cliente ou marca?), qual o mundo ordinário e o desafio, o mentor/guia, as provas e obstáculos, a transformação, e o retorno com o elixir. Adapte para 3 formatos: post de redes sociais, vídeo de 60s, e landing page.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Blue Ocean</div>
+        <div class="prompt-title">Estratégia de Diferenciação Blue Ocean</div>
+        <div class="prompt-text">Aplique a Estratégia do Oceano Azul para o marketing de [EMPRESA/PRODUTO]. Crie o Canvas de Estratégia mapeando atributos competitivos do setor, identifique o que pode ser: eliminado (desnecessário), reduzido (abaixo do padrão), aumentado (acima do padrão), e criado (novo para o setor). Formule a curva de valor única e o pitch de marketing resultante.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">UX & Jornada</div>
+        <div class="prompt-title">Mapa de Jornada do Cliente Omnichannel</div>
+        <div class="prompt-text">Crie um mapa detalhado da jornada do cliente para [PRODUTO/SERVIÇO] cobrindo todas as fases: awareness, consideração, decisão, compra, onboarding, uso, fidelização e advocacy. Para cada fase: touchpoints principais, emoções do cliente, oportunidades de marketing digital, conteúdo ideal, e métricas de acompanhamento. Identifique os 3 momentos críticos que mais impactam a conversão.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec2 -->
+
+
+  <!-- ── SECTION 3 · IA & Conteúdo ──────────────────────────── -->
+  <div class="section-panel sec3" id="sec3">
+    <div class="section-header">
+      <div class="sec-num">03</div>
+      <div class="sec-info">
+        <div class="sec-title">Marketing & Criação de Conteúdo via Inteligência Artificial</div>
+        <div class="sec-desc">Workflows, prompts e estratégias para produzir conteúdo de marketing de alta qualidade usando ferramentas de IA generativa — escalando produção sem perder autenticidade.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Content Engine</div>
+        <div class="prompt-title">Motor de Conteúdo com IA</div>
+        <div class="prompt-text">Crie um sistema de produção de conteúdo com IA para [MARCA] que gere 30 posts/mês. Defina: arquitetura de temas (pilares de conteúdo), workflow de produção (IA → revisão humana → publicação), prompts base para cada tipo de post, processo de manutenção de voz da marca, e KPIs de eficiência (tempo por post, custo por publicação, taxa de aprovação).</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Prompt Engineering</div>
+        <div class="prompt-title">Engenharia de Prompts para Marketing</div>
+        <div class="prompt-text">Ensine as técnicas avançadas de prompt engineering aplicadas especificamente ao marketing digital: role prompting (persona de especialista), chain-of-thought para análises estratégicas, few-shot learning com exemplos de marca, prompts com restrições e tom de voz, e mega-prompts para campanhas completas. Inclua 5 templates prontos para uso imediato.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Vídeo IA</div>
+        <div class="prompt-title">Produção de Vídeo Marketing com IA</div>
+        <div class="prompt-text">Desenvolva um workflow completo de produção de vídeos de marketing usando IA. Ferramentas: roteiro (Claude/GPT), voiceover (ElevenLabs), avatares (HeyGen), imagens (Midjourney), vídeo (Runway/Sora), edição (CapCut AI). Para cada etapa: prompt específico, configurações recomendadas, tempo estimado, e dicas de qualidade. Foco em vídeos de 15-60s para redes sociais.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">SEO + IA</div>
+        <div class="prompt-title">SEO Potencializado por IA</div>
+        <div class="prompt-text">Crie uma estratégia de SEO aumentada por IA para [SITE/NICHO]. Inclua: pesquisa de palavras-chave com IA (ferramentas e prompts), geração de clusters de conteúdo, otimização on-page automatizada, criação de meta-descriptions e títulos em escala, estratégia de link building assistida por IA, e monitoramento de posições com alertas automáticos.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Email Marketing</div>
+        <div class="prompt-title">Sequência de Email com IA Generativa</div>
+        <div class="prompt-text">Desenvolva uma sequência completa de email marketing para [PRODUTO/SERVIÇO] usando IA. Crie: email de boas-vindas (abertura + proposta de valor), 3 emails de nurturing com conteúdo educacional, email de oferta principal com urgência, sequência de carrinho abandonado (3 emails), e campanha de reengajamento. Para cada email: assunto, preview text, estrutura, CTA e lógica de personalização.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Repurposing</div>
+        <div class="prompt-title">Máquina de Repurposing de Conteúdo</div>
+        <div class="prompt-text">Crie um sistema de repurposing de conteúdo com IA onde 1 peça original gera 20+ variações. Fluxo: artigo longo → resumo executivo, thread de Twitter, carrossel LinkedIn, roteiro de podcast, 5 posts de Instagram, newsletter, infográfico (briefing), short video (roteiro), FAQ, e quiz. Inclua prompts específicos para cada transformação mantendo consistência de mensagem.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec3 -->
+
+
+  <!-- ── SECTION 4 · AI Agency ──────────────────────────────── -->
+  <div class="section-panel sec4" id="sec4">
+    <div class="section-header">
+      <div class="sec-num">04</div>
+      <div class="sec-info">
+        <div class="sec-title">AI Agency — Organização, Aprendizado & Aplicação</div>
+        <div class="sec-desc">Como estruturar uma agência de marketing orientada por inteligência artificial — processos, equipes, ferramentas e metodologias para operação eficiente e escalável.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Estrutura</div>
+        <div class="prompt-title">Blueprint de AI Agency</div>
+        <div class="prompt-text">Desenhe o blueprint completo de uma AI Agency de marketing digital para [TAMANHO/TIPO]. Inclua: estrutura organizacional (papéis humanos + agentes de IA), stack tecnológico por departamento, fluxos de trabalho principais (onboarding de cliente, produção de conteúdo, relatórios), SLAs de entrega, e modelo de precificação baseado em valor. Foque em operação enxuta e altamente lucrativa.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Processos</div>
+        <div class="prompt-title">SOPs com IA para Agências</div>
+        <div class="prompt-text">Crie SOPs (Procedimentos Operacionais Padrão) para as principais operações de uma agência de marketing digital usando IA. Cubra: briefing e onboarding de cliente (com agente de IA), pesquisa e estratégia, produção de conteúdo multicanal, gestão de mídia paga, relatórios automatizados, e gestão de crises. Para cada SOP: responsável, ferramentas de IA, tempo estimado, e checklist de qualidade.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Clientes</div>
+        <div class="prompt-title">Sistema de Gestão de Clientes com IA</div>
+        <div class="prompt-text">Desenvolva um sistema completo de gestão de clientes para agência de marketing potencializado por IA. Inclua: CRM inteligente com scoring de saúde do cliente, sistema de alertas proativos, automação de relatórios mensais personalizados, chatbot de atendimento, análise preditiva de churn, e dashboard executivo com métricas de ROI em tempo real.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Treinamento</div>
+        <div class="prompt-title">Programa de IA Literacy para Times</div>
+        <div class="prompt-text">Crie um programa de AI Literacy para equipes de agências de marketing. Estruture em 3 níveis: Iniciante (fundamentos de IA, ferramentas essenciais, primeiros prompts), Intermediário (prompt engineering avançado, automação de workflows, integração de ferramentas), e Avançado (construção de agentes, fine-tuning, desenvolvimento de GPTs personalizados). Inclua trilha de aprendizado e projetos práticos por nível.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Pitching</div>
+        <div class="prompt-title">Proposta Comercial de AI Agency</div>
+        <div class="prompt-text">Elabore uma proposta comercial impactante para uma AI Agency de marketing digital para [CLIENTE POTENCIAL]. Inclua: diagnóstico do problema atual do cliente, nossa abordagem única com IA, case studies relevantes, plano de trabalho detalhado (primeiros 90 dias), ROI projetado com metodologia de cálculo, investimento e formas de pagamento, e diferenciais competitivos. Tom: consultivo e orientado a resultados.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Métricas</div>
+        <div class="prompt-title">Dashboard de Performance de AI Agency</div>
+        <div class="prompt-text">Crie um framework completo de métricas e KPIs para uma AI Agency de marketing. Organize por camadas: métricas de negócio (receita, margem, LTV, churn), métricas de entrega (velocidade, qualidade, satisfação), métricas de IA (uso de ferramentas, economia de tempo, taxa de aprovação), e métricas de cliente (ROI, crescimento, NPS). Inclua targets benchmarks para cada KPI.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec4 -->
+
+
+  <!-- ── SECTION 5 · Criadores Digitais ────────────────────── -->
+  <div class="section-panel sec5" id="sec5">
+    <div class="section-header">
+      <div class="sec-num">05</div>
+      <div class="sec-info">
+        <div class="sec-title">Criadores Digitais & Inteligência Artificial</div>
+        <div class="sec-desc">Como designers, videomakers, redatores, social media managers, educadores, streamers e devs criativos podem usar IA para amplificar seu trabalho, produtividade e renda.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Design</div>
+        <div class="prompt-title">Designer + IA: Workflow Otimizado</div>
+        <div class="prompt-text">Crie um guia prático para designers que querem incorporar IA no seu workflow sem perder a essência criativa. Inclua: ferramentas por categoria (conceituação, geração de imagens, UI/UX, animação, branding), como usar IA para explorar mais conceitos em menos tempo, prompts de Midjourney/Adobe Firefly para diferentes estilos, e como posicionar IA como ferramenta de colaboração criativa para clientes.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Videomaker</div>
+        <div class="prompt-title">Videomaker Aumentado por IA</div>
+        <div class="prompt-text">Desenvolva um sistema de produção de vídeo com IA para videomakers freelancers. Aborde: pré-produção (roteiro com Claude, storyboard com Midjourney), produção (prompt engineering para b-roll com Runway, legendas automáticas), pós-produção (edição assistida por IA, color grading, trilha sonora generativa). Inclua como reduzir 60% do tempo de produção mantendo qualidade premium.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Social Media</div>
+        <div class="prompt-title">Social Media Manager 10x com IA</div>
+        <div class="prompt-text">Crie o sistema de trabalho de um Social Media Manager aumentado por IA capaz de gerenciar 10x mais contas. Inclua: calendário editorial automatizado com IA, geração de posts em lote por plataforma, sistema de resposta e moderação com IA, análise de performance e otimização automática, criação de relatórios para clientes, e ferramentas recomendadas (Buffer AI, Hootsuite OwlyWriter, Lately.ai).</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Educadores</div>
+        <div class="prompt-title">Educador Digital com IA</div>
+        <div class="prompt-text">Desenvolva um framework para educadores digitais usarem IA para criar, escalar e monetizar cursos online. Cubra: criação de currículo com IA, produção de materiais didáticos (videoaulas, PDFs, quizzes), personalização da experiência de aprendizado, chatbot de tutor personalizado, análise de engajamento e desempenho dos alunos, e estratégia de marketing do curso com IA.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Streamer</div>
+        <div class="prompt-title">Streamer & Creator Potencializado por IA</div>
+        <div class="prompt-text">Crie um guia completo de como streamers e criadores de conteúdo podem usar IA para crescer mais rápido. Inclua: geração de títulos e thumbnails de alta CTR com IA, sistema de clipagem automática de melhores momentos, chatbot de moderação e engajamento de comunidade, análise preditiva de horários e formatos, criação de merchandise com IA, e estratégia de múltiplas plataformas simultâneas.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Dev Criativo</div>
+        <div class="prompt-title">Dev Criativo: Produtos Digitais com IA</div>
+        <div class="prompt-text">Explore como devs criativos podem construir e monetizar produtos digitais usando IA. Aborde: desenvolvimento de ferramentas de IA para criadores (geradores de prompts, dashboards, automações), APIs de IA para integrar em projetos (Anthropic, OpenAI, Replicate), construção de micro-SaaS baseados em IA para nichos de marketing, e estratégias de go-to-market para devs que criam para criadores.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec5 -->
+
+
+  <!-- ── SECTION 6 · Copywriting ────────────────────────────── -->
+  <div class="section-panel sec6" id="sec6">
+    <div class="section-header">
+      <div class="sec-num">06</div>
+      <div class="sec-info">
+        <div class="sec-title">Redação Publicitária & Inteligência Artificial</div>
+        <div class="sec-desc">Como copywriters podem usar IA para escrever mais, melhor e mais rápido — sem perder a voz, o impacto e a persuasão que fazem uma copy verdadeiramente funcionar.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Frameworks</div>
+        <div class="prompt-title">Copy com IA: Frameworks Clássicos</div>
+        <div class="prompt-text">Aplique os principais frameworks de copywriting usando IA. Para [PRODUTO/SERVIÇO], gere copy nos seguintes formatos: AIDA (Atenção-Interesse-Desejo-Ação), PAS (Problema-Agitação-Solução), 4Us (Urgente-Único-Útil-Ultra-específico), Before-After-Bridge, e Star-Story-Solution. Para cada framework: versão curta (100 palavras) e longa (300 palavras), adaptada para [PLATAFORMA].</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Headlines</div>
+        <div class="prompt-title">Gerador de Headlines de Alta Conversão</div>
+        <div class="prompt-text">Crie 20 headlines poderosas para [PRODUTO/SERVIÇO/OFERTA]. Utilize diferentes técnicas: curiosidade (gap de informação), benefício direto, número específico, pergunta que gera identificação, urgência genuína, prova social implícita, e contra-narrativa surpreendente. Avalie cada headline com score de 1-10 em clareza, curiosidade e impacto. Sugira as top 3 para A/B test.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Sales Page</div>
+        <div class="prompt-title">Sales Page Completa com IA</div>
+        <div class="prompt-text">Escreva uma sales page completa e altamente persuasiva para [PRODUTO/SERVIÇO] com preço de [VALOR] para [PÚBLICO-ALVO]. Estrutura: headline poderosa + subheadline, identificação do problema (agitação emocional), apresentação da solução, lista de benefícios (não features), prova social (depoimentos e resultados), sobre o criador, detalhamento da oferta, garantia irresistível, FAQ, e CTA final urgente.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Ads</div>
+        <div class="prompt-title">Copy de Anúncios Pagos com IA</div>
+        <div class="prompt-text">Gere copy otimizada para anúncios pagos de [PRODUTO/SERVIÇO] para [PÚBLICO]. Crie variações para: Google Ads (5 headlines + 4 descriptions para RSA), Meta Ads (primary text curto/médio/longo, headline, description), LinkedIn Ads (sponsored content e message ads), e TikTok Ads (script de 15s e 30s). Inclua palavras-chave de alto intent e ganchos emocionais específicos por plataforma.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Tom de Voz</div>
+        <div class="prompt-title">Sistema de Tom de Voz de Marca com IA</div>
+        <div class="prompt-text">Crie um guia de tom de voz completo para [MARCA] para uso com ferramentas de IA. Inclua: arquétipos de marca (Jung), 5 palavras-chave de personalidade com exemplos do que É e do que NÃO É, espectro tonal (formal ↔ casual, sério ↔ divertido), exemplos de reescrita de mesmo texto em diferentes tons, e 10 frases proibidas + alternativas para manter autenticidade.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Neuro Copy</div>
+        <div class="prompt-title">Neuro Copywriting Assistido por IA</div>
+        <div class="prompt-text">Aplique princípios de neuromarketing e psicologia da persuasão na copy de [PRODUTO/SERVIÇO] usando IA. Use os gatilhos: reciprocidade, escassez genuína, autoridade, prova social, afinidade/identidade, e urgência. Inclua técnicas de ancoragem de preço, efeito de contraste, linguagem sensorial, e microcomprometimentos progressivos. Reescreva a copy atual aplicando esses princípios.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec6 -->
+
+
+  <!-- ── SECTION 7 · Agentes & ROI ──────────────────────────── -->
+  <div class="section-panel sec7" id="sec7">
+    <div class="section-header">
+      <div class="sec-num">07</div>
+      <div class="sec-info">
+        <div class="sec-title">Agentes de IA, Agentic Web & Orquestração</div>
+        <div class="sec-desc">Aplicação prática de AI Agency, Agent Factory, Agentic Web e Agent Orchestrator no marketing digital — automação inteligente, resultados mensuráveis e retorno sobre conteúdo.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Orquestração</div>
+        <div class="prompt-title">Orquestrador de Agentes de Marketing</div>
+        <div class="prompt-text">Projete um sistema de orquestração de agentes de IA para marketing digital. Defina: agente orquestrador central (estratégia e coordenação), agentes especializados (pesquisa, conteúdo, ads, SEO, analytics, social, email), protocolos de comunicação entre agentes, sistema de memória compartilhada, mecanismos de feedback e aprendizado, e dashboard de monitoramento em tempo real. Use como referência frameworks como AutoGPT, CrewAI ou LangGraph.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Agent Factory</div>
+        <div class="prompt-title">Fábrica de Agentes para Campanhas</div>
+        <div class="prompt-text">Crie uma Agent Factory para produção automatizada de campanhas de marketing digital. Defina: tipos de agentes (pesquisador, estrategista, redator, designer de prompt, analista), sistema de templates de agentes reutilizáveis, processo de instanciação por tipo de campanha, mecanismo de controle de qualidade entre agentes, e métricas de performance por agente. Inclua código exemplo em Python usando LangChain ou CrewAI.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">ROI de Conteúdo</div>
+        <div class="prompt-title">Sistema de Medição de ROI com Agentes</div>
+        <div class="prompt-text">Desenvolva um sistema agêntico de medição e otimização de ROI de conteúdo de marketing. Inclua: agente coletor de dados (analytics, ads, CRM), agente analista (correlação conteúdo → conversão), agente otimizador (recomendações automáticas), agente de relatório (geração automática de insights), e agente de teste (A/B testing contínuo). Defina KPIs: CPL, CAC, LTV, ROAS, e tempo médio para conversão.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Agentic Web</div>
+        <div class="prompt-title">Marketing na Agentic Web</div>
+        <div class="prompt-text">Explique como o marketing digital precisa se adaptar para a Agentic Web — onde agentes de IA tomam decisões de compra e consumo de conteúdo em nome dos usuários. Aborde: otimização de conteúdo para ser descoberto e processado por agentes (AEO - Agent Experience Optimization), novas estratégias de distribuição, como criar conteúdo que agentes recomendam, e como marcas devem se posicionar neste paradigma.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Automação</div>
+        <div class="prompt-title">Pipeline de Automação de Marketing com n8n</div>
+        <div class="prompt-text">Projete pipelines de automação de marketing usando n8n + agentes de IA. Crie fluxos para: publicação multicanal automatizada (blog → redes sociais → newsletter → podcast), monitoramento de menções + resposta automática, geração diária de relatório de performance, qualificação automática de leads com IA, e campanha de nutrição personalizada por comportamento. Inclua integrações com Airtable, Notion, e plataformas de anúncios.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Resultados</div>
+        <div class="prompt-title">Case Study: Resultados com Agentes de IA</div>
+        <div class="prompt-text">Analise e documente um case study de implementação de agentes de IA em marketing digital para [EMPRESA/SETOR]. Estruture: contexto e desafios antes da implementação, solução arquitetada (agentes, ferramentas, integrações), processo de implementação em fases, resultados mensuráveis (before/after com % de melhoria), lições aprendidas e ajustes realizados, e recomendações para outras empresas do setor.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec7 -->
+
+
+  <!-- ── SECTION 8 · Claude AI ──────────────────────────────── -->
+  <div class="section-panel sec8" id="sec8">
+    <div class="section-header">
+      <div class="sec-num">08</div>
+      <div class="sec-info">
+        <div class="sec-title">Marketing & Criação de Conteúdo via Claude AI</div>
+        <div class="sec-desc">Prompts especializados para usar Claude (Anthropic) como aliado estratégico na criação de conteúdo de marketing — aproveitando suas capacidades únicas de raciocínio, pesquisa e escrita.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Estratégia</div>
+        <div class="prompt-title">Claude como Estrategista de Marketing</div>
+        <div class="prompt-text">Você é meu Chief Marketing Officer. Analise profundamente [EMPRESA/PRODUTO]: mercado, concorrência, público, posicionamento atual. Em seguida, desenvolva uma estratégia de marketing digital completa para os próximos 6 meses com: objetivos SMART, canais prioritários com justificativa, budget allocation, calendário de ações, métricas de acompanhamento semanal, e plano de contingência para os principais riscos.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Pesquisa</div>
+        <div class="prompt-title">Claude para Deep Research de Mercado</div>
+        <div class="prompt-text">Conduza uma análise profunda do mercado de [NICHO/SETOR] no Brasil. Inclua: tamanho de mercado e crescimento, principais players e análise de posicionamento, análise de gaps e oportunidades, comportamento e dores do consumidor ideal, tendências macro e micro que impactarão o setor em 2025-2027, e recomendações estratégicas baseadas na análise. Apresente com dados estruturados e fontes quando possível.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Conteúdo Longo</div>
+        <div class="prompt-title">Claude para Conteúdo de Autoridade</div>
+        <div class="prompt-text">Escreva um artigo de autoridade sobre [TEMA] para [PÚBLICO] no blog de [MARCA]. Extensão: 2000-2500 palavras. Formato: introdução com gancho forte, 5-7 seções com subtítulos H2/H3, dados e estatísticas referenciados, exemplos práticos e casos reais, conclusão com chamada para ação. Tom: especialista mas acessível. SEO: palavra-chave principal [KW] com densidade de 1-2%, otimizado para featured snippet.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Análise Crítica</div>
+        <div class="prompt-title">Claude para Análise de Campanhas</div>
+        <div class="prompt-text">Analise criticamente a campanha de marketing [DESCREVER CAMPANHA] de [MARCA]. Avalie: clareza e força da mensagem central, coerência com o posicionamento da marca, eficácia dos gatilhos emocionais e racionais utilizados, adequação ao público e canais, pontos fortes a manter, pontos fracos e como melhorar, e uma versão alternativa reimaginada com as melhorias aplicadas.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Persona</div>
+        <div class="prompt-title">Claude como Persona de Cliente</div>
+        <div class="prompt-text">Incorpore a persona de [NOME DA PERSONA]: [DESCRIÇÃO DETALHADA - idade, profissão, dores, objetivos, comportamento digital]. Responda como esta persona às seguintes perguntas sobre [PRODUTO/SERVIÇO]: Quais são suas principais dúvidas? O que te impede de comprar? Que tipo de conteúdo te convenceria? Quais palavras ressoam com você? O que te faria compartilhar este produto? Use esta resposta para refinar nossa estratégia de comunicação.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Claude API</div>
+        <div class="prompt-title">Integração da API Claude em Marketing</div>
+        <div class="prompt-text">Explique como integrar a API do Claude (Anthropic) em ferramentas de marketing digital. Inclua: casos de uso ideais (personalização em escala, análise de sentimento, geração de variações de copy, categorização de feedback), configuração básica da API (autenticação, parâmetros essenciais), exemplos de prompts de sistema para diferentes contextos de marketing, e boas práticas de uso responsável e custo-eficiente.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec8 -->
+
+
+  <!-- ── SECTION 9 · Negócios com IA ───────────────────────── -->
+  <div class="section-panel sec9" id="sec9">
+    <div class="section-header">
+      <div class="sec-num">09</div>
+      <div class="sec-info">
+        <div class="sec-title">Construindo Negócios com IA no Marketing Digital</div>
+        <div class="sec-desc">Ideias, modelos de negócio, estratégias de go-to-market e frameworks para construir negócios rentáveis que combinam marketing digital e inteligência artificial.</div>
+      </div>
+    </div>
+
+    <div class="prompt-grid">
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Modelo de Negócio</div>
+        <div class="prompt-title">10 Modelos de Negócio IA + Marketing</div>
+        <div class="prompt-text">Gere 10 modelos de negócio inovadores que combinam IA e marketing digital com potencial de receita de 6 dígitos. Para cada modelo: descrição do negócio em 2 linhas, público-alvo ideal, proposta de valor única, fontes de receita, custo de aquisição de cliente estimado, LTV esperado, tech stack necessário, e tempo estimado para primeiros R$10.000 em receita. Ordene por viabilidade para um solopreneur.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Validação</div>
+        <div class="prompt-title">Validação de Ideia de Negócio com IA</div>
+        <div class="prompt-text">Valide a ideia de negócio [DESCREVER IDEIA] usando o framework de validação acelerado por IA. Etapas: análise de mercado e tamanho (TAM/SAM/SOM), pesquisa de concorrência e diferenciação, criação de ICP (Ideal Customer Profile), design de experimento de validação mínimo (Landing Page + Ads), métricas de sucesso do experimento, e análise de riscos críticos com mitigações. Tempo total: 7 dias.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Go-to-Market</div>
+        <div class="prompt-title">Estratégia GTM com IA para Startups</div>
+        <div class="prompt-text">Desenvolva uma estratégia Go-to-Market completa para [STARTUP/PRODUTO] usando IA como vantagem competitiva. Inclua: segmentação e priorização de mercados, canais de aquisição por estágio de crescimento, estratégia de conteúdo para cada fase do funil, automação de vendas com IA (outreach, qualificação, follow-up), sistema de métricas e OKRs, e plano de 90 dias com marcos de crescimento.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Personal Brand</div>
+        <div class="prompt-title">Personal Brand de IA Expert em Marketing</div>
+        <div class="prompt-text">Construa uma estratégia de personal brand para se tornar uma referência em IA + Marketing Digital. Inclua: nicho específico e posicionamento (não seja generalista), pilares de conteúdo que demonstram expertise, plataformas prioritárias e frequência de publicação, estratégia de construção de audiência de 0 a 10.000 seguidores, criação de lead magnets e funil de monetização, e como usar IA para produzir conteúdo sem perder autenticidade.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Micro-SaaS</div>
+        <div class="prompt-title">Micro-SaaS de Marketing com IA</div>
+        <div class="prompt-text">Identifique oportunidades de Micro-SaaS no interseção de IA e marketing digital. Gere 5 ideias de produto com: problema específico que resolve, funcionalidades MVP (3-5 features), stack tecnológico (APIs de IA + no-code/low-code), modelo de precificação (freemium ou pago), canais de distribuição, e projeção de MRR em 12 meses. Priorize produtos que um dev solo possa construir em 30-60 dias.</div>
+      </div>
+
+      <div class="prompt-card">
+        <button class="copy-btn" onclick="copyPrompt(this)">COPIAR</button>
+        <div class="prompt-tag">Consultoria</div>
+        <div class="prompt-title">Consultoria de IA para Empresas</div>
+        <div class="prompt-text">Estruture um serviço de consultoria em IA para Marketing Digital para empresas de médio porte. Defina: escopo de serviços (diagnóstico, estratégia, implementação, treinamento), pacotes e precificação (básico R$X, intermediário R$Y, premium R$Z), processo de entrega em fases, entregáveis por fase, como demonstrar ROI para o cliente, e estratégia de captação dos primeiros 5 clientes. Inclua template de proposta comercial.</div>
+      </div>
+
+    </div>
+  </div><!-- /#sec9 -->
+
+
+  <!-- ── SECTION 10 · Recursos ──────────────────────────────── -->
+  <div class="section-panel sec10" id="sec10">
+    <div class="section-header">
+      <div class="sec-num">10</div>
+      <div class="sec-info">
+        <div class="sec-title">Recursos de Aprendizado — Cursos, Livros, Comunidades & Mais</div>
+        <div class="sec-desc">Curadoria completa de recursos para dominar IA + Marketing Digital: cursos, artigos científicos, palestras, bootcamps, canais do YouTube, academys, documentação e bases de prompts.</div>
+      </div>
+    </div>
+
+    <div class="res-grid">
+      <!-- Courses -->
+      <div class="res-card"><div class="res-type">🎓 Curso</div><div class="res-name">DeepLearning.AI — Prompt Engineering for Developers</div><div class="res-desc">Andrew Ng + OpenAI. Fundamentos de prompt engineering para aplicações práticas. Gratuito.</div></div>
+      <div class="res-card"><div class="res-type">🎓 Curso</div><div class="res-name">HubSpot Academy — AI in Marketing</div><div class="res-desc">Certificação gratuita sobre uso de IA em marketing digital, automação e geração de conteúdo.</div></div>
+      <div class="res-card"><div class="res-type">🎓 Curso</div><div class="res-name">Google — Fundamentals of Digital Marketing</div><div class="res-desc">26 módulos gratuitos certificados pelo IAB. Base sólida em marketing digital.</div></div>
+      <div class="res-card"><div class="res-type">🎓 Bootcamp</div><div class="res-name">Anthropic — Prompt Engineering Bootcamp</div><div class="res-desc">Treinamento oficial da Anthropic para uso avançado de Claude em aplicações de negócios.</div></div>
+      <div class="res-card"><div class="res-type">🎓 Curso</div><div class="res-name">Coursera — AI for Business (UPenn/Wharton)</div><div class="res-desc">Aplicações práticas de IA em estratégia de negócios, marketing e operações.</div></div>
+      <div class="res-card"><div class="res-type">🎓 Academy</div><div class="res-name">Meta Blueprint — AI-Powered Advertising</div><div class="res-desc">Certificação oficial Meta sobre campanhas de anúncios otimizadas por inteligência artificial.</div></div>
+      <!-- YouTube -->
+      <div class="res-card"><div class="res-type">▶️ YouTube</div><div class="res-name">Matt Wolfe — Future Tools</div><div class="res-desc">Reviews semanais das melhores ferramentas de IA para criadores e marketers. Altamente recomendado.</div></div>
+      <div class="res-card"><div class="res-type">▶️ YouTube</div><div class="res-name">Marketing Against the Grain (HubSpot)</div><div class="res-desc">Kipp Bodnar e Kieran Flanagan discutem estratégias de marketing inovadoras e uso de IA.</div></div>
+      <div class="res-card"><div class="res-type">▶️ YouTube</div><div class="res-name">Liam Ottley — AI Business Systems</div><div class="res-desc">Construção de AI Agencies, automações e sistemas de negócio baseados em IA.</div></div>
+      <div class="res-card"><div class="res-type">▶️ Playlist</div><div class="res-name">Anthropic — Getting Started with Claude</div><div class="res-desc">Série oficial de tutoriais para usar Claude em casos de uso de marketing e negócios.</div></div>
+      <div class="res-card"><div class="res-type">▶️ YouTube</div><div class="res-name">Nick Kolenda — Psychology of Marketing</div><div class="res-desc">Canal sobre psicologia da persuasão, neuromarketing e copywriting baseado em ciência.</div></div>
+      <div class="res-card"><div class="res-type">▶️ YouTube</div><div class="res-name">AI Jason — Agentic Workflows</div><div class="res-desc">Tutoriais práticos de criação de agentes de IA para marketing e automação com n8n e LangChain.</div></div>
+      <!-- Docs & Tools -->
+      <div class="res-card"><div class="res-type">📚 Documentação</div><div class="res-name">Anthropic Docs — Claude API</div><div class="res-desc">docs.anthropic.com — Documentação oficial da API Claude com exemplos de uso em marketing.</div></div>
+      <div class="res-card"><div class="res-type">📚 Documentação</div><div class="res-name">OpenAI Cookbook</div><div class="res-desc">cookbook.openai.com — Receitas práticas e notebooks para casos de uso de marketing com GPT.</div></div>
+      <div class="res-card"><div class="res-type">📚 Documentação</div><div class="res-name">LangChain Docs — Marketing Agents</div><div class="res-desc">Guias oficiais para construir agentes de IA com LangChain para automação de marketing.</div></div>
+      <div class="res-card"><div class="res-type">🗃️ Base de Prompts</div><div class="res-name">PromptBase — Marketing Templates</div><div class="res-desc">Marketplace com templates de prompts de alta qualidade para marketing, copy e conteúdo.</div></div>
+      <div class="res-card"><div class="res-type">🗃️ Base de Prompts</div><div class="res-name">FlowGPT — Marketing Collection</div><div class="res-desc">Comunidade gratuita com milhares de prompts de marketing testados e avaliados.</div></div>
+      <div class="res-card"><div class="res-type">🗃️ Base de Prompts</div><div class="res-name">AIPRM for ChatGPT</div><div class="res-desc">Extensão Chrome com biblioteca de prompts curados para SEO, copywriting e marketing digital.</div></div>
+      <!-- Books -->
+      <div class="res-card"><div class="res-type">📖 Livro</div><div class="res-name">Marketing Artificial Intelligence — Roetzer & Kaput</div><div class="res-desc">O guia definitivo sobre como aplicar IA no marketing. Base teórica e prática para profissionais.</div></div>
+      <div class="res-card"><div class="res-type">📖 Livro</div><div class="res-name">Predictably Irrational — Dan Ariely</div><div class="res-desc">Comportamento do consumidor e vieses cognitivos. Essencial para copywriting e UX de marketing.</div></div>
+      <div class="res-card"><div class="res-type">📖 Livro</div><div class="res-name">Influence: Science and Practice — Cialdini</div><div class="res-desc">Os 7 princípios da persuasão. Leitura obrigatória para todo profissional de marketing.</div></div>
+      <div class="res-card"><div class="res-type">📖 Livro</div><div class="res-name">This is Marketing — Seth Godin</div><div class="res-desc">A filosofia do marketing moderno centrado em mudança, permissão e tribos.</div></div>
+      <!-- Research -->
+      <div class="res-card"><div class="res-type">🔬 Artigo Científico</div><div class="res-name">MIT Sloan — AI in Marketing (2024)</div><div class="res-desc">Pesquisa acadêmica sobre impacto mensurável de IA em performance de campanhas de marketing.</div></div>
+      <div class="res-card"><div class="res-type">🔬 Pesquisa</div><div class="res-name">McKinsey — The AI-powered marketing organization</div><div class="res-desc">Relatório McKinsey sobre como organizar equipes de marketing orientadas por IA. Dados de ROI.</div></div>
+      <div class="res-card"><div class="res-type">🔬 Artigo</div><div class="res-name">Harvard Business Review — Generative AI and Marketing</div><div class="res-desc">Análise do impacto da IA generativa em criatividade, personalização e eficiência de marketing.</div></div>
+      <!-- Communities -->
+      <div class="res-card"><div class="res-type">💬 Comunidade</div><div class="res-name">Marketing AI Institute Community</div><div class="res-desc">Maior comunidade global de profissionais de marketing focados em IA. Eventos, cases e networking.</div></div>
+      <div class="res-card"><div class="res-type">💬 Comunidade</div><div class="res-name">r/AIMarketing — Reddit</div><div class="res-desc">Comunidade ativa com discussões sobre ferramentas, estratégias e casos de uso de IA em marketing.</div></div>
+      <div class="res-card"><div class="res-type">💬 Discord</div><div class="res-name">Futurepedia AI Community</div><div class="res-desc">Discord de +50k membros discutindo as melhores ferramentas de IA para criadores e marketers.</div></div>
+      <!-- Events -->
+      <div class="res-card"><div class="res-type">🎤 Palestra</div><div class="res-name">Content Marketing World — AI Track</div><div class="res-desc">Maior conferência de marketing de conteúdo do mundo com trilha dedicada a IA. Palestras anuais.</div></div>
+      <div class="res-card"><div class="res-type">🔧 Workshop</div><div class="res-name">Anthropic: Prompt Engineering for Business</div><div class="res-desc">Workshops oficiais da Anthropic sobre prompt engineering aplicado a casos de negócio e marketing.</div></div>
+      <div class="res-card"><div class="res-type">🎤 Palestra</div><div class="res-name">TED Talks — AI and the Future of Marketing</div><div class="res-desc">Série de TED Talks sobre como IA está transformando comunicação, publicidade e marketing.</div></div>
+    </div>
+
+    <!-- Builder -->
+    <div class="builder-section" style="margin-top: 24px;">
+      <div class="builder-title">🔍 Gerador de Prompt de Busca de Recursos</div>
+      <div class="chip-group">
+        <span class="chip" onclick="toggleChip(this,'recurso')">Curso gratuito</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">Livro</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">YouTube</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">Bootcamp</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">Artigo científico</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">Comunidade</span>
+        <span class="chip" onclick="toggleChip(this,'recurso')">Workshop</span>
+      </div>
+      <div class="chip-group">
+        <span class="chip" onclick="toggleChip(this,'nivel')">Iniciante</span>
+        <span class="chip" onclick="toggleChip(this,'nivel')">Intermediário</span>
+        <span class="chip" onclick="toggleChip(this,'nivel')">Avançado</span>
+      </div>
+      <div class="output-area" id="builder10-output"><span class="output-empty">Selecione tipo de recurso e nível...</span></div>
+      <div class="action-row">
+        <button class="btn-primary"   onclick="buildPrompt10()">GERAR BUSCA</button>
+        <button class="btn-secondary" onclick="clearBuilder('builder10-output')">LIMPAR</button>
+      </div>
+    </div>
+  </div><!-- /#sec10 -->
+
+</div><!-- /.main -->
+
+<!-- ── Toast Notification ─────────────────────────────────── -->
+<div id="toast">✓ PROMPT COPIADO</div>
+
+<!-- Scripts -->
+<script src="app.js"></script>
+
+</body>
+</html>
